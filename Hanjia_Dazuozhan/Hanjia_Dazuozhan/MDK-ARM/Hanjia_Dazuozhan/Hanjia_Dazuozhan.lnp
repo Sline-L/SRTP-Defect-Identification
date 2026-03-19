@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"hanjia_dazuozhan\startup_stm32f103xb.o"
+"hanjia_dazuozhan\main.o"
+"hanjia_dazuozhan\gpio.o"
+"hanjia_dazuozhan\tim.o"
+"hanjia_dazuozhan\usart.o"
+"hanjia_dazuozhan\stm32f1xx_it.o"
+"hanjia_dazuozhan\stm32f1xx_hal_msp.o"
+"hanjia_dazuozhan\stm32f1xx_hal_gpio_ex.o"
+"hanjia_dazuozhan\stm32f1xx_hal_tim.o"
+"hanjia_dazuozhan\stm32f1xx_hal_tim_ex.o"
+"hanjia_dazuozhan\stm32f1xx_hal.o"
+"hanjia_dazuozhan\stm32f1xx_hal_rcc.o"
+"hanjia_dazuozhan\stm32f1xx_hal_rcc_ex.o"
+"hanjia_dazuozhan\stm32f1xx_hal_gpio.o"
+"hanjia_dazuozhan\stm32f1xx_hal_dma.o"
+"hanjia_dazuozhan\stm32f1xx_hal_cortex.o"
+"hanjia_dazuozhan\stm32f1xx_hal_pwr.o"
+"hanjia_dazuozhan\stm32f1xx_hal_flash.o"
+"hanjia_dazuozhan\stm32f1xx_hal_flash_ex.o"
+"hanjia_dazuozhan\stm32f1xx_hal_exti.o"
+"hanjia_dazuozhan\stm32f1xx_hal_uart.o"
+"hanjia_dazuozhan\system_stm32f1xx.o"
+--strict --scatter "Hanjia_Dazuozhan\Hanjia_Dazuozhan.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Hanjia_Dazuozhan.map" -o Hanjia_Dazuozhan\Hanjia_Dazuozhan.axf
